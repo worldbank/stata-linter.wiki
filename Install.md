@@ -1,4 +1,14 @@
-# Installation and basic usage
+# Installation and basic settings
+
+## Requirements
+
+* Python
+  * Packages:
+    * openpyxl
+    * pandas
+* Stata 15 or higher
+
+## Installation
 
 To install the `stata_linter` package, you have to run the following on stata:
 
