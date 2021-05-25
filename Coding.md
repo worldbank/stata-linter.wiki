@@ -2,6 +2,29 @@
 
 > Taken from [The DIME Analytics Data Handbook](https://worldbank.github.io/dime-data-handbook/coding.html#writing-good-code)
 
+## Styles rules
+
+1. Replace delimit to three forward slashes (///)
+It is recommended to avoid to use delimit command.  This command removes the delimit command and add three forward slashes /// to appropriate places.
+
+1. Replace hard tabs to soft tabs (= whitespaces)
+It is recommended to avoid to use hard tabs.  This command replaces them with soft tabs (= whitespaces, usually 2 or 4 whitespaces are used).
+
+1. Use indents in brackets after for and while loops or if/else conditions
+For better readability, it is recommended to add indentations within brackets of for-loops, while-loops, and if/else statements.  If there are no proper indentations, this command adds whitespaces.
+
+1. Break too long lines
+Too long lines should be avoided.  When a line is too long, this command breaks the line into multiple lines using line breaks (///).
+
+1. Add a whitespace before a curly bracket
+This command adds a whitespace before a curly bracket of for-loops, while-loops, or if/else statements.
+
+1. Remove blank lines before closing curly brackets
+This command removes blank lines before closing curly brackets of for-loops, while-loops, or if/else statements.
+
+1. Remove duplicated blank lines
+This command removes duplicated blank lines.
+
 ## Writing a good code
 
 “Good” code has two elements: (1) it is correct, in that it doesn’t produce any errors and its outputs are the objects intended, and (2) it is useful and comprehensible to someone who hasn’t seen it before (or even someone who has, weeks, months, or years later). Many researchers have only been trained to code correctly. But we believe that when your code runs on your computer and you get the desired results, you are only half-done writing good code. Good code is easy to read and replicate, making it easier to spot mistakes. Good code reduces sampling, randomization, and cleaning errors. Good code can easily be reviewed by others before it’s published and can be re-used afterwards. We always tell people to “code as if a stranger is reading it”.
