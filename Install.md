@@ -33,9 +33,9 @@ If the modules are installed, you should get a path directory. If you have probl
 
 ### Stata
 
-Since the introduction of Stata 16, we can now use invoke Python from Stata. Therefore, if you are using a lower version, unfortunately you won't be able to use the `stata_linter` package. For more documentation about Stata/Python integration visit this [link](https://www.stata.com/manuals/ppystataintegration.pdf).
+Since the introduction of Stata 16, we can now invoke Python from Stata. Therefore, if you are using a lower version, unfortunately you won't be able to run the `stata_linter` package. For more documentation about Stata/Python integration visit this [link](https://www.stata.com/manuals/ppystataintegration.pdf).
 
-## How to install the stata_linter package?
+## How to install this package?
 
 After you have checked all the requirements above, you can install the `stata_linter` package by running the following code on Stata:
 
