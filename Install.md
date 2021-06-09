@@ -5,7 +5,7 @@ The `stata_linter` package requires Python to properly detect and correct bad co
 ## Requirements
 
 * Python 3
-  * Packages:
+  * Packages (modules):
     * openpyxl
     * pandas
 * Stata 16 or higher

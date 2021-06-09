@@ -1,6 +1,5 @@
 # Welcome
 
-The **stata_linter** package provides a set of commands that attempt to improve the readability of Stata do files.
-The list of commands will be extended continuously, and suggestions for new commands are greatly appreciated.
-The commands are written based on *good coding practices* according to the standards at the [Development Impact EValuation Unit](https://www.worldbank.org/en/research/dime) (The World Bank’s unit for Impact Evaluations).
-For these standards, refer to [DIME's Stata Coding practices](https://dimewiki.worldbank.org/wiki/Stata_Coding_Practices) and the _Appendix: The DIME Analytics Coding Guide_ chapter of [Development Research in Practice](https://worldbank.github.io/dime-data-handbook/), or the [coding](Coding.md) section of this wiki.
+The **stata_linter** package provides a set of tools for detecting and correcting bad practices on Stata do-files. The tools are integrated in the `lint` command which _is_ an opinionated detector that attempts to improve readability of Stata do files. The command is written based on the good coding practices at the Development Impact Evaluation Unit of The World Bank.
+
+For these standards, refer to [DIME's Stata Coding practices](https://dimewiki.worldbank.org/wiki/Stata_Coding_Practices) and _Appendix: The DIME Analytics Coding Guide_ of the book "[Development Research in Practice](https://worldbank.github.io/dime-data-handbook/)."
