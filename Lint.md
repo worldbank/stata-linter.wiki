@@ -64,7 +64,7 @@ Check =====================
 ...
 ```
 
-### Detection: Examples
+### Examples
 
 Let's see a global folder path for running these examples:
 
@@ -75,8 +75,6 @@ Let's see a global folder path for running these examples:
 ```
 
 This repo contains one example called "bad" that is located in the `/test` folder.
-
-#### One do-file
 
 For one do-file, we can run the following lines of code that will detect bad practices.
 
@@ -90,15 +88,14 @@ lint "${test_dir}/bad.do", nosummary
 
 You can export the results to an excel file:
 
-```
+```stata
 // Lint with results in excel file
 lint "${test_dir}/bad.do", nosummary          ///
   excel("${test_dir}/detect_lint.xlsx")      
 ```
 
-#### For two or more do-files at the same time
-
 You can also detect bad practices in all the do-files that are in a directory:
+
 ```stata
 // Lint a folder
 lint "${test_dir}"
@@ -106,12 +103,11 @@ lint "${test_dir}"
 
 And you can also export the results of that folder: 
 
-```
+```stata
 // Lint a folder and create an excel file
 lint "${test_dir}",                           ///
   excel("${test_dir}/detect_output_all.xlsx")
 ```
-
 
 ## Correction
 
@@ -127,7 +123,7 @@ lint "input_file" using "output_file"
 
 We recommend you that the output file name be different from the input file name as the original do-file should be kept as a backup.
 
-### Correction: Examples
+### Examples
 
 The basic usage would be:
 
