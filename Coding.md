@@ -2,30 +2,64 @@
 
 > Taken from [The DIME Analytics Data Handbook](https://worldbank.github.io/dime-data-handbook/coding.html#writing-good-code)
 
-## Styles rules
+## Style and check rules
 
-The style rules used throughout the `stata_linter` package are the following:
+### Style
 
-1. Replace delimit to three forward slashes (///)
-It is recommended to avoid to use delimit command.  This command removes the delimit command and add three forward slashes /// to appropriate places.
+- Use soft tabs (i.e., whitespaces), not hard tabs
+Use white spaces (usually 2 or 4 whitespaces are used) instead of hard tabs. You can change this option in the do-file editor preferences.
 
-1. Replace hard tabs to soft tabs (= whitespaces)
-It is recommended to avoid to use hard tabs.  This command replaces them with soft tabs (= whitespaces, usually 2 or 4 whitespaces are used).
+- Avoid to use abstract index names
+In *for loops*, index names should describe what the code is looping over.  Hence, for example, avoid coding like this:
 
-1. Use indents in brackets after for and while loops or if/else conditions
-For better readability, it is recommended to add indentations within brackets of for-loops, while-loops, and if/else statements.  If there are no proper indentations, this command adds whitespaces.
+  ```
+  foreach i of var cassava maize wheat { }
+  ```
 
-1. Break too long lines
-Too long lines should be avoided.  When a line is too long, this command breaks the line into multiple lines using line breaks (///).
+  Instead, when looping commands should name that index descriptively:
 
-1. Add a whitespace before a curly bracket
-This command adds a whitespace before a curly bracket of for-loops, while-loops, or if/else statements.
+  ```
+  foreach crop of var cassava maize wheat { }
+  ```
 
-1. Remove blank lines before closing curly brackets
-This command removes blank lines before closing curly brackets of for-loops, while-loops, or if/else statements.
+- Use proper indentations:
+After declaring for loop statement or if-else statement, add indentation with whitespaces (usually 2 or 4 whitespaces).
 
-1. Remove duplicated blank lines
-This command removes duplicated blank lines.
+- Use indentations after declaring newline symbols `///`:
+After a new line statement `(///)`, add indentation (usually 2 or 4 whitespaces).
+
+- Use `!missing` function for conditions of missing values:
+For clarity, use `!missing(var)` instead of `var < .` or `var != .`
+
+- Do not use `delimit`, instead use `///` for line breaks:
+More information about the use of line breaks [here](https://worldbank.github.io/dime-data-handbook/coding.html#line-breaks).
+
+- Do not use `cd` command to change the current folder:
+Use absolute and dynamic file paths. More about this [here](https://worldbank.github.io/dime-data-handbook/coding.html#writing-file-paths).
+
+- Use line breaks for too long lines:
+For lines that are too long, use `///` for line breaks and divide them into multiple lines. It is recommended to restrict the number of characters in a line under 80.  Whereas sometimes this is difficult since, for example, Stata does not allow line
+breaks within double quotes, try to follow this rule when possible.
+
+- Add whitespaces around math symbols such as `+, =, <, >,` etc.:
+For better readability, add whitespaces around math symbols.  For example, write `gen a = b + c if d == e` instead of `gen a=b+c if d==e`.
+
+- Specify the condition in the if statement:
+Always explicitly specify the condition in the if statement.  For example, declare `if var == 1` instead of `if var`.
+
+- Use curly brackets for global macros:
+Always use `${ }` for global macros.  For instance, use `${global}` instead of `$global`.
+
+### Check
+
+- Check if missing values are properly taken into account:
+Note that `a != 0` includes cases where a is missing.
+
+- Check if backslashes are not used in file paths:
+Check if backslashes `(\)` are not used in file paths. If you are using them, then replace them with forward slashes `(/)`.
+
+- Check if tildes `(~)` are not used for negations:
+If you are using tildes `(~)` are used for negations, replace them with the bang symbol `(!)`.
 
 ## Writing a good code
 
